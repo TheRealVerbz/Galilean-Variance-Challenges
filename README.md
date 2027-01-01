@@ -71,9 +71,9 @@ Here is an example of the "bolt race" or laser beam visual in a real demonstrati
 
 A friend on X/Twitter made a bunch of animations for each of the first 10 scenarios. So I’ll include those after presenting each scenario. This reply to the challenge was submitted by X user @realSonnyMorgan / Thomas K. Morgan II. (Semper Fi)
 
-[![Watch: Animation by Thomas K. Morgan II (@realSonnyMorgan)](images/video-thumbs/02-scenario-01.jpg)](https://verbz.substack.com/api/v1/video/upload/82cb1828-9978-4709-a9c6-28510fa39e0a/src)
+https://github.com/user-attachments/assets/1acab19e-55b5-4a55-ad93-28786e507ea4
 
-▶ *Animation by Thomas K. Morgan II (@realSonnyMorgan) (0:50) — click to watch.* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 1 on X](https://x.com/TheRealVerbz/status/2131865314145288561)
+▶ *Animation by Thomas K. Morgan II (@realSonnyMorgan) (0:50)* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 1 on X](https://x.com/TheRealVerbz/status/2131865314145288561)
 
 [Scenario 1 folder](volume-1/01-laser-pulse-approaching-star/README.md) · [Scenario 1 on X](https://x.com/TheRealVerbz/status/2131865314145288561) · [↑ Back to top](#galilean-variance-challenges-to-relativity-vol-1)
 
@@ -90,9 +90,9 @@ Attached, I included a segment from my 71 part video series on the Rebirth of Cl
 
 A pulse of light is like a spherical shockwave. (But without need for any medium!)
 
-[![Watch: Pulse of light — segment from The Rebirth of Classical Physics: Relativity vs Reality](images/video-thumbs/03-scenario-02.jpg)](https://verbz.substack.com/api/v1/video/upload/0db27ffc-057a-4707-8ceb-8cba84755894/src)
+https://github.com/user-attachments/assets/db81134e-d204-41ea-b2a3-37d714789409
 
-▶ *Pulse of light — segment from The Rebirth of Classical Physics: Relativity vs Reality (0:51) — click to watch.* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [also on X](https://x.com/TheRealVerbz/status/1773766486945145027)
+▶ *Pulse of light — segment from The Rebirth of Classical Physics: Relativity vs Reality (0:51)* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [also on X](https://x.com/TheRealVerbz/status/1773766486945145027)
 
 The laser pointer diagram leads into this other larger scenario about the initial wave packet from a star reaching Earth or a planet ... with a delay.  
 But reality never delays. Just the properties of illumination, which allow you to see reality in real time… The disembodied light which allows us to see reality has a delay.
@@ -101,9 +101,9 @@ Also attached are 2 different visuals for a stationary star and stationary obser
 
 A couple years ago, I was playing around with ChatGPT4o and asked it to use Javascript to make an html code for animations depicting a star putting out a burst of light.... the star extinguishes... but the light that already left the star continues to travel out. I went back and forth until rendering these following visualizations.
 
-[![Watch: Star emitting a burst of light and then extinguishing](images/video-thumbs/04-scenario-02.jpg)](https://verbz.substack.com/api/v1/video/upload/c481e91b-267d-475c-a6c2-5e96c83e45c0/src)
+https://github.com/user-attachments/assets/538d44dd-b7af-491e-830e-e37187df0908
 
-▶ *Star emitting a burst of light and then extinguishing (1:14) — click to watch.* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 2 on X](https://x.com/TheRealVerbz/status/2132196458082472023)
+▶ *Star emitting a burst of light and then extinguishing (1:14)* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 2 on X](https://x.com/TheRealVerbz/status/2132196458082472023)
 
 When the star disappears... the light being put out at a constant just ceases and stops all of a sudden. There is a definitive Wave-Front and Wave-End.  
 When the light ceases from the source, a wall of darkness will travel at the speed of light towards the target. Convex wave-front... concave wave-end.
@@ -114,22 +114,22 @@ You could see stars orbiting “nothing” and attribute that to a non-existent 
 
 These depictions are to highlight that light is not a recording of reality and time is not relative. We are not seeing back in time equal to the distance it takes light to travel. But rather everything we see is happening in real-time regardless of distance, gravity, acceleration, size or any factors. There is a delay in the wavefronts and wave-ends and a delay in the property of illumination from a given source. But light does not host the chronology of events as if light is a recording of reality or that reality itself is a transmission or broadcast.
 
-[![Watch: Starlight and gravity continuing after the star disappears](images/video-thumbs/05-scenario-02.jpg)](https://verbz.substack.com/api/v1/video/upload/9136aeca-56a8-4a3a-80aa-6487925848b4/src)
+https://github.com/user-attachments/assets/a95126a6-d4e5-4161-b351-5574553b21e8
 
-▶ *Starlight and gravity continuing after the star disappears (1:12) — click to watch.* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [also on X](https://x.com/TheRealVerbz/status/1797046860169064925)
+▶ *Starlight and gravity continuing after the star disappears (1:12)* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [also on X](https://x.com/TheRealVerbz/status/1797046860169064925)
 
 Thomas K. Morgan’s submission:
 
-[![Watch: Animation by Thomas K. Morgan II (@realSonnyMorgan)](images/video-thumbs/06-scenario-02.jpg)](https://verbz.substack.com/api/v1/video/upload/eefe7ac7-22bd-425c-9e57-a05dc0dec004/src)
+https://github.com/user-attachments/assets/ad216669-453e-4696-b4c1-c3e8c4b6216e
 
-▶ *Animation by Thomas K. Morgan II (@realSonnyMorgan) (0:55) — click to watch.* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 2 on X](https://x.com/TheRealVerbz/status/2132196458082472023)
+▶ *Animation by Thomas K. Morgan II (@realSonnyMorgan) (0:55)* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 2 on X](https://x.com/TheRealVerbz/status/2132196458082472023)
 
 Here is another amazing render from Dylan Tull on Facebook!  
 I like Dylan’s video for this one because it’s so comprehensive and with great audio.
 
-[![Watch: Animation by Dylan Tull](images/video-thumbs/07-scenario-02.jpg)](https://verbz.substack.com/api/v1/video/upload/6dd46038-c3f4-49f1-8b7a-8d1aa4cc906b/src)
+https://github.com/user-attachments/assets/2924f84f-0cae-43ca-8cd2-5b27fed8ec13
 
-▶ *Animation by Dylan Tull (2:57) — click to watch.* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 2 on X](https://x.com/TheRealVerbz/status/2132196458082472023)
+▶ *Animation by Dylan Tull (2:57)* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 2 on X](https://x.com/TheRealVerbz/status/2132196458082472023)
 
 These scenarios are taken from my Book 3 on Time. From my 4 part series called Galilean Variance. (As opposed to Relativity's Lorentz invariance.)  
 And also opposed to Aether Theory's Galilean invariance.
@@ -169,9 +169,9 @@ Here is a short video to demonstrate the concept for further context.
 Here is yet another fantastic render from [@realSonnyMorgan](https://x.com/realSonnyMorgan) on X/Twitter.  
 Truly amazing gentleman to put these together on his own volition.
 
-[![Watch: Animation by Thomas K. Morgan II (@realSonnyMorgan)](images/video-thumbs/09-scenario-03.jpg)](https://verbz.substack.com/api/v1/video/upload/5729605e-ae74-4f73-bc59-4fed253f2300/src)
+https://github.com/user-attachments/assets/62ad0fce-b18c-4369-a530-f520e85fcffc
 
-▶ *Animation by Thomas K. Morgan II (@realSonnyMorgan) (0:55) — click to watch.* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 3 on X](https://x.com/TheRealVerbz/status/2132586720017412314)
+▶ *Animation by Thomas K. Morgan II (@realSonnyMorgan) (0:55)* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 3 on X](https://x.com/TheRealVerbz/status/2132586720017412314)
 
 [Scenario 3 folder](volume-1/03-stationary-vs-approaching-lasers/README.md) · [Scenario 3 on X](https://x.com/TheRealVerbz/status/2132586720017412314) · [↑ Back to top](#galilean-variance-challenges-to-relativity-vol-1)
 
@@ -185,9 +185,9 @@ This visual demonstrates the impossibility of measuring a difference in the spee
 
 Even though one observer might see a flash of disembodied light before another observer... both observers will still measure the velocity of that incoming light as always being "c".
 
-[![Watch: Velocity illusion and local re-emission](images/video-thumbs/10-scenario-04.jpg)](https://verbz.substack.com/api/v1/video/upload/69b8f0dc-0ca0-451b-9cee-cc81ecb8e083/src)
+https://github.com/user-attachments/assets/85d70758-d039-41bb-bb9f-1202c79d9376
 
-▶ *Velocity illusion and local re-emission (0:14) — click to watch.* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 4 on X](https://x.com/TheRealVerbz/status/2132933467596026125)
+▶ *Velocity illusion and local re-emission (0:14)* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 4 on X](https://x.com/TheRealVerbz/status/2132933467596026125)
 
 Because the electrons making up the observer, target, interferometer, sensor or measuring device will always absorb the incoming primary light which will then diminish as it is absorbed... while a brand new secondary light is simultaneously re-emitted from those same electrons. The velocity of the primary is cancelled out and extinguished. Becomes extinct. A new wavepacket is produced which then resets the velocity from that new frame of reference. Producing the frequency of interference between the energy making up the source versus the energy making up the absorber/target.
 
@@ -249,9 +249,9 @@ Here is an animation I put together using javascript to make an html code that y
 
 It’s a brand new light at every point of interference. And the sine waves are always in phase at the boundary of the media.
 
-[![Watch: Interactive sinewave animation](images/video-thumbs/12-scenario-04.jpg)](https://verbz.substack.com/api/v1/video/upload/656e7bbe-efe3-4d66-beb9-a4af599a3d0b/src)
+https://github.com/user-attachments/assets/764cab40-bb92-45ab-bb0f-33c5968ec9df
 
-▶ *Interactive sinewave animation (1:25) — click to watch.* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 4 on X](https://x.com/TheRealVerbz/status/2132933467596026125)
+▶ *Interactive sinewave animation (1:25)* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 4 on X](https://x.com/TheRealVerbz/status/2132933467596026125)
 
 You can test out the page yourself in the link below.  
 (Works best on a desktop or iPad)  
@@ -265,9 +265,9 @@ Also see these 2 clips I spliced together into one video. They are from my 71 pa
 
 And the visual render from Thomas K. Morgan II:
 
-[![Watch: Animation by Thomas K. Morgan II (@realSonnyMorgan)](images/video-thumbs/14-scenario-04.jpg)](https://verbz.substack.com/api/v1/video/upload/fc3d6fca-d17f-46a8-b612-7c6691e09a79/src)
+https://github.com/user-attachments/assets/5242e9f7-2972-400c-83c3-d4bd2ba7f5a9
 
-▶ *Animation by Thomas K. Morgan II (@realSonnyMorgan) (1:10) — click to watch.* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 4 on X](https://x.com/TheRealVerbz/status/2132933467596026125)
+▶ *Animation by Thomas K. Morgan II (@realSonnyMorgan) (1:10)* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 4 on X](https://x.com/TheRealVerbz/status/2132933467596026125)
 
 [Scenario 4 folder](volume-1/04-same-light-bounce-vs-new-light-reemitted/README.md) · [Scenario 4 on X](https://x.com/TheRealVerbz/status/2132933467596026125) · [↑ Back to top](#galilean-variance-challenges-to-relativity-vol-1)
 
@@ -301,15 +301,15 @@ Here is another physical example of the same animation:
 
 ![Scenario 5 — image 22](images/article/22-scenario-05.jpg)
 
-[![Watch: Constant from source vs constancy in all frames of reference](images/video-thumbs/15-scenario-05.jpg)](https://verbz.substack.com/api/v1/video/upload/072c8d1e-8bfb-4fdd-aaa7-6e7fc0015420/src)
+https://github.com/user-attachments/assets/baf14f5d-cdd0-4010-9208-6016bdc256e7
 
-▶ *Constant from source vs constancy in all frames of reference (0:16) — click to watch.* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 5 on X](https://x.com/TheRealVerbz/status/2133278675647025186)
+▶ *Constant from source vs constancy in all frames of reference (0:16)* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 5 on X](https://x.com/TheRealVerbz/status/2133278675647025186)
 
 And here is another great visual render/prompt from Thomas K. Morgan II.
 
-[![Watch: Animation by Thomas K. Morgan II (@realSonnyMorgan)](images/video-thumbs/16-scenario-05.jpg)](https://verbz.substack.com/api/v1/video/upload/76b2dfbe-d820-4e47-a2eb-a98c1990d371/src)
+https://github.com/user-attachments/assets/10b9ad99-4323-48c2-b0f7-4bc0a544c456
 
-▶ *Animation by Thomas K. Morgan II (@realSonnyMorgan) (0:55) — click to watch.* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 5 on X](https://x.com/TheRealVerbz/status/2133278675647025186)
+▶ *Animation by Thomas K. Morgan II (@realSonnyMorgan) (0:55)* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 5 on X](https://x.com/TheRealVerbz/status/2133278675647025186)
 
 [Scenario 5 folder](volume-1/05-constant-of-c-vs-constancy-of-light/README.md) · [Scenario 5 on X](https://x.com/TheRealVerbz/status/2133278675647025186) · [↑ Back to top](#galilean-variance-challenges-to-relativity-vol-1)
 
@@ -362,9 +362,9 @@ In the variable model (Galilean Variance/ Dr. Dowdye's Extinction Shift Principl
 
 Here are some moving visuals consistent with the others as Thomas K Morgan II has rendered.
 
-[![Watch: Animation by Thomas K. Morgan II (@realSonnyMorgan)](images/video-thumbs/17-scenario-06.jpg)](https://verbz.substack.com/api/v1/video/upload/3bec03f2-9b16-4a86-93de-c1fca2918246/src)
+https://github.com/user-attachments/assets/885f90f3-540c-482d-99a4-61af9a57b830
 
-▶ *Animation by Thomas K. Morgan II (@realSonnyMorgan) (0:55) — click to watch.* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 6 on X](https://x.com/TheRealVerbz/status/2133637463155609997)
+▶ *Animation by Thomas K. Morgan II (@realSonnyMorgan) (0:55)* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 6 on X](https://x.com/TheRealVerbz/status/2133637463155609997)
 
 [Scenario 6 folder](volume-1/06-william-de-sitter-double-star/README.md) · [Scenario 6 on X](https://x.com/TheRealVerbz/status/2133637463155609997) · [↑ Back to top](#galilean-variance-challenges-to-relativity-vol-1)
 
@@ -411,9 +411,9 @@ But from that zoomed out persepctive, you can see the colored wave-packets trave
 
 It doesn't matter how far you zoom out! There is only now to observe. But there WILL be a lag and delay for a given color/wavepacket to reach distant observers.  But all points in space are already illuminated by other starlight. So if you're too far away... you'll just see the club in real-time but without any disco lights. You'll just see them in white light because that's the source already illuminating the scene.
 
-[![Watch: Goethe color lights](images/video-thumbs/18-scenario-07a.jpg)](https://verbz.substack.com/api/v1/video/upload/b505aea6-dc83-4e6d-a3a5-2ba22bfef7f8/src)
+https://github.com/user-attachments/assets/bc41c89a-33e0-42dc-a195-89f814fc7c9a
 
-▶ *Goethe color lights (1:40) — click to watch.* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 7a on X](https://x.com/TheRealVerbz/status/2134009665658974357)
+▶ *Goethe color lights (1:40)* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 7a on X](https://x.com/TheRealVerbz/status/2134009665658974357)
 
 ![Scenario 7a — image 29](images/article/29-scenario-07a.jpg)
 
@@ -461,9 +461,9 @@ Or, watch parts 26-32 and 50-60 in the original links here:
 
 Here is a moving animation of Scenario 7a & 7b from Thomas K Morgan II:
 
-[![Watch: Scenarios 7a and 7b — animation by Thomas K. Morgan II (@realSonnyMorgan)](images/video-thumbs/21-scenario-07b.jpg)](https://verbz.substack.com/api/v1/video/upload/fb839353-53fb-4122-bb59-ed11d8af17f4/src)
+https://github.com/user-attachments/assets/f615b90b-8d03-46c4-a963-f94a669fc280
 
-▶ *Scenarios 7a and 7b — animation by Thomas K. Morgan II (@realSonnyMorgan) (0:58) — click to watch.* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 7b on X](https://x.com/TheRealVerbz/status/2134019558315094117)
+▶ *Scenarios 7a and 7b — animation by Thomas K. Morgan II (@realSonnyMorgan) (0:58)* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 7b on X](https://x.com/TheRealVerbz/status/2134019558315094117)
 
 [Scenario 7b folder](volume-1/07b-daredevil-analogy/README.md) · [Scenario 7b on X](https://x.com/TheRealVerbz/status/2134019558315094117) · [↑ Back to top](#galilean-variance-challenges-to-relativity-vol-1)
 
@@ -501,9 +501,9 @@ What you see with your eyes is happening in real-time with no delay of reality o
 
 The moving visual render by Thomas K Morgan II:
 
-[![Watch: Animation by Thomas K. Morgan II (@realSonnyMorgan)](images/video-thumbs/23-scenario-08.jpg)](https://verbz.substack.com/api/v1/video/upload/978ca50d-e582-4b63-b19c-949e0b7d1e52/src)
+https://github.com/user-attachments/assets/0df37536-c481-4d64-8505-22cb20b98204
 
-▶ *Animation by Thomas K. Morgan II (@realSonnyMorgan) (1:02) — click to watch.* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 8 on X](https://x.com/TheRealVerbz/status/2134362965487104334)
+▶ *Animation by Thomas K. Morgan II (@realSonnyMorgan) (1:02)* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 8 on X](https://x.com/TheRealVerbz/status/2134362965487104334)
 
 [Scenario 8 folder](volume-1/08-outrunning-a-flash-of-light/README.md) · [Scenario 8 on X](https://x.com/TheRealVerbz/status/2134362965487104334) · [↑ Back to top](#galilean-variance-challenges-to-relativity-vol-1)
 
@@ -578,9 +578,9 @@ It would cost something around $250,000 to demonstrate all 4 scenarios on one ta
 Looking at the experiment or looking away won't affect the independent results whatsoever for any factor or combination of factors.  
 (See attached video of Dr. Dowdye's crude animation originally from his https://extinctionshift.com site. The site has been recently rebuilt.)
 
-[![Watch: Double slit animation by Dr. Edward Dowdye](images/video-thumbs/25-scenario-10.jpg)](https://verbz.substack.com/api/v1/video/upload/fb6d8a97-17a2-4bb9-b3a6-fb8f22b7ddc3/src)
+https://github.com/user-attachments/assets/247f8037-60ca-4311-812e-b9d142f05ec7
 
-▶ *Double slit animation by Dr. Edward Dowdye (1:51) — click to watch.* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 10 on X](https://x.com/TheRealVerbz/status/2135099704992296963)
+▶ *Double slit animation by Dr. Edward Dowdye (1:51)* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 10 on X](https://x.com/TheRealVerbz/status/2135099704992296963)
 
 Photons and electromagnetic radiation is not "made of" particles or made of anything. There is no literal interchange of mass to energy or vice versa.
 
@@ -598,9 +598,9 @@ E = Δmc² = mₒc²
 
 See this following attached video on Dr. Edward Dowdye's work on Fission, inelastic collisions, effective mass versus relativistic mass, and more.
 
-[![Watch: Dr. Edward Dowdye on fission, collisions, and effective mass](images/video-thumbs/26-scenario-10.jpg)](https://verbz.substack.com/api/v1/video/upload/84d7065c-8263-4e7e-8461-42d74a6ca919/src)
+https://github.com/user-attachments/assets/080df7ff-03e9-435e-a0de-e36ea2da8a76
 
-▶ *Dr. Edward Dowdye on fission, collisions, and effective mass (2:03) — click to watch.* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 10 on X](https://x.com/TheRealVerbz/status/2135099704992296963)
+▶ *Dr. Edward Dowdye on fission, collisions, and effective mass (2:03)* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 10 on X](https://x.com/TheRealVerbz/status/2135099704992296963)
 
 ![Scenario 10 — image 49](images/article/49-scenario-10.jpg)
 
@@ -614,9 +614,9 @@ Richard Feynman indicated that classical physics could not account for the resul
 
 Here is a render from Thomas K Morgan II for the double slit scenarios.
 
-[![Watch: Double slit animation by Thomas K. Morgan II (@realSonnyMorgan)](images/video-thumbs/27-scenario-10.jpg)](https://verbz.substack.com/api/v1/video/upload/c38ad4fb-578a-4112-b4ba-0b68aefd79bd/src)
+https://github.com/user-attachments/assets/914e0a14-27bb-4b70-8f47-8c9874e56625
 
-▶ *Double slit animation by Thomas K. Morgan II (@realSonnyMorgan) (1:02) — click to watch.* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 10 on X](https://x.com/TheRealVerbz/status/2135099704992296963)
+▶ *Double slit animation by Thomas K. Morgan II (@realSonnyMorgan) (1:02)* · [View in the Substack article](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity) · [Scenario 10 on X](https://x.com/TheRealVerbz/status/2135099704992296963)
 
 See following attached image of the side-by-side equations under Quantum Field theory versus Galilean Variance/Classical Physics/Dowdye's Extinction Shift Principle.) These come from chapter 3 of my own Book 1 on LIGHT.
 
@@ -743,79 +743,3 @@ Website:
 [https://galileanvariance.com](https://galileanvariance.com/)
 
 [↑ Back to top](#galilean-variance-challenges-to-relativity-vol-1)
-
-
-https://github.com/user-attachments/assets/1acab19e-55b5-4a55-ad93-28786e507ea4
-
-
-
-https://github.com/user-attachments/assets/db81134e-d204-41ea-b2a3-37d714789409
-
-
-
-https://github.com/user-attachments/assets/538d44dd-b7af-491e-830e-e37187df0908
-
-
-
-https://github.com/user-attachments/assets/a95126a6-d4e5-4161-b351-5574553b21e8
-
-
-
-https://github.com/user-attachments/assets/ad216669-453e-4696-b4c1-c3e8c4b6216e
-
-
-
-https://github.com/user-attachments/assets/2924f84f-0cae-43ca-8cd2-5b27fed8ec13
-
-
-
-https://github.com/user-attachments/assets/62ad0fce-b18c-4369-a530-f520e85fcffc
-
-
-
-https://github.com/user-attachments/assets/85d70758-d039-41bb-bb9f-1202c79d9376
-
-
-
-https://github.com/user-attachments/assets/764cab40-bb92-45ab-bb0f-33c5968ec9df
-
-
-
-https://github.com/user-attachments/assets/5242e9f7-2972-400c-83c3-d4bd2ba7f5a9
-
-
-
-https://github.com/user-attachments/assets/baf14f5d-cdd0-4010-9208-6016bdc256e7
-
-
-
-https://github.com/user-attachments/assets/10b9ad99-4323-48c2-b0f7-4bc0a544c456
-
-
-
-https://github.com/user-attachments/assets/885f90f3-540c-482d-99a4-61af9a57b830
-
-
-
-https://github.com/user-attachments/assets/bc41c89a-33e0-42dc-a195-89f814fc7c9a
-
-
-
-https://github.com/user-attachments/assets/f615b90b-8d03-46c4-a963-f94a669fc280
-
-
-
-https://github.com/user-attachments/assets/0df37536-c481-4d64-8505-22cb20b98204
-
-
-
-https://github.com/user-attachments/assets/247f8037-60ca-4311-812e-b9d142f05ec7
-
-
-
-https://github.com/user-attachments/assets/080df7ff-03e9-435e-a0de-e36ea2da8a76
-
-
-
-https://github.com/user-attachments/assets/914e0a14-27bb-4b70-8f47-8c9874e56625
-
