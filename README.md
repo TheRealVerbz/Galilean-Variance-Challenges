@@ -1,4 +1,4 @@
-# Galilean Variance Challenges to Relativity (Vol. 1)
+# Galilean Variance Challenges to Relativity
 
 **A Call to Graphic Designers and AI Prompters**  
 Jason Verbelli · Originally published on [Substack](https://verbz.substack.com/p/galilean-variance-challenges-to-relativity)
